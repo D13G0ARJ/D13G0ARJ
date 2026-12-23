@@ -5,84 +5,147 @@
 </div>
 
 <div align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=3399FF&center=true&vCenter=true&width=600&lines=Hola+%F0%9F%91%8B,+soy+Diego+Rodr%C3%ADguez;Full+Stack+Developer;AI+%26+Data+Science+Specialist;Laravel+%7C+Python+%7C+React" alt="Typing SVG" />
-  
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&pause=1000&color=3399FF&center=true&vCenter=true&width=600&lines=Hola+%F0%9F%91%8B,+soy+Diego+Rodr%C3%ADguez;Ingeniero+de+Sistemas;Desarrollador+Full+Stack;Laravel+%7C+Vue+%7C+React" alt="Diego Rodríguez" />
+
   <p>
-    <a href="https://www.linkedin.com/in/diego-rodr%C3%ADguez-218929179/">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <a href="https://www.linkedin.com/in/d13g0arj">
+      <img src="https://img.shields.io/badge/LinkedIn-Conectar-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
     </a>
     <a href="https://diego-rodriguez-portfolio.vercel.app/">
-      <img src="https://img.shields.io/badge/Portfolio-Visit%20Site-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+      <img src="https://img.shields.io/badge/Portafolio-Ver%20sitio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portafolio"/>
+    </a>
+    <a href="https://diego-rodriguez-portfolio.vercel.app/cv-es.pdf">
+      <img src="https://img.shields.io/badge/CV-Descargar-123458?style=for-the-badge&logo=adobeacrobatreader&logoColor=white" alt="CV"/>
     </a>
     <a href="mailto:rodrijime34@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+      <img src="https://img.shields.io/badge/Email-Contacto-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
     </a>
-  </p>
-  
-  <p>
-    <img src="https://img.shields.io/github/followers/D13G0ARJ?label=Followers&style=social" alt="Followers">
-    <img src="https://img.shields.io/github/stars/D13G0ARJ?label=Total%20Stars&style=social" alt="Stars">
-    <img src="https://komarev.com/ghpvc/?username=D13G0ARJ&style=flat-square&label=Views&color=blue" alt="Profile Views" />
   </p>
 </div>
 
+---
 
-### 👨‍💻 Perfil Profesional
+### 👨‍💻 Sobre mí
 
-Soy un **Ingeniero de Software** con visión estratégica, especializado en el desarrollo de aplicaciones web de alto rendimiento. Mi experiencia se centra en construir arquitecturas escalables que integran **Inteligencia Artificial y Ciencia de Datos**.
+Soy **Ingeniero de Sistemas** y desarrollador **Full Stack**. Construyo y mantengo aplicaciones web con **Laravel, Vue y React**, y publico productos propios de principio a fin: aplicaciones de escritorio para Windows con Electron y aplicaciones Android con Capacitor.
 
-**Lo que aporto a tu equipo:**
-* 🌍 **Experiencia Remota:** Cuento con una sólida trayectoria trabajando en entornos 100% remotos, demostrando autodisciplina, comunicación asíncrona efectiva y gestión proactiva del tiempo.
-* 🚀 **Gestión Ágil & Jira:** Domino el ciclo de vida de desarrollo bajo metodologías ágiles. Soy experto gestionando flujos de trabajo en **Jira**, asegurando el seguimiento preciso de tickets y el cumplimiento de plazos.
-* 🧩 **Desarrollo Modular:** Me especializo en la arquitectura basada en componentes y módulos, lo que facilita el mantenimiento, la escalabilidad y la integración limpia de nuevas funcionalidades.
+* 🌍 **Trabajo remoto:** un año en una empresa española, 100% en remoto, a cargo del mantenimiento y la resolución de incidencias de aplicaciones Laravel en producción sobre una plataforma multitenant.
+* 🧩 **Proyectos freelance:** sistemas web a medida para distintos clientes, desde el análisis de requerimientos hasta el despliegue.
+* 🚀 **De la idea al instalador:** diseño, desarrollo, pruebas, despliegue con Docker e integración continua con GitHub Actions.
 
 ---
 
-### 🛠️ Hard Skills & Arsenal Tecnológico
+### 💼 En qué puedo ayudarte
+
+* **Sistemas web a medida:** inventario, ventas, facturación, reservas y paneles administrativos.
+* **Mantenimiento y rescate de aplicaciones Laravel:** corrección de errores, actualización de versiones y despliegue.
+* **Aplicaciones de escritorio y móviles:** Windows con Electron y Android con Capacitor, con instalador y actualización automática.
+* **Integraciones y automatización:** APIs REST, asistentes con IA y bots de Telegram.
+
+---
+
+### ⭐ Proyectos destacados
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://diego-rodriguez-portfolio.vercel.app/#projects"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/nexus-wms.webp" alt="Nexus WMS" width="100%"/></a>
+<br/>
+<a href="https://diego-rodriguez-portfolio.vercel.app/#projects"><b>Nexus WMS</b></a> · <i>Código privado</i>
+<br/>
+Gestión de almacenes multi-sucursal con movimientos de inventario atómicos, colas sobre Redis y control de acceso por roles.
+<br/>
+<sub>Laravel 11 · Livewire 3 · MySQL · Redis · Docker</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/D13G0ARJ/doclibre"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/doclibre.webp" alt="DocLibre" width="100%"/></a>
+<br/>
+<a href="https://github.com/D13G0ARJ/doclibre"><b>DocLibre</b></a>
+<br/>
+Editor de PDF, Word y Excel para Android: gratis, sin anuncios y sin conexión.
+<br/>
+<sub>React · TypeScript · Capacitor</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/D13G0ARJ/aire"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/aire.webp" alt="Aire" width="100%"/></a>
+<br/>
+<a href="https://github.com/D13G0ARJ/aire"><b>Aire</b></a>
+<br/>
+Analizador de disco para Windows que muestra qué ocupa espacio y lo libera sin riesgo.
+<br/>
+<sub>Electron · JavaScript</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/D13G0ARJ/notas"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/notas-es.webp" alt="Notas" width="100%"/></a>
+<br/>
+<a href="https://github.com/D13G0ARJ/notas"><b>Notas</b></a>
+<br/>
+Notas adhesivas para Windows que entienden recordatorios en lenguaje natural y se sincronizan con Telegram.
+<br/>
+<sub>Electron · Bot de Telegram</sub>
+</td>
+</tr>
+</table>
+
+Más detalles y capturas en mi [portafolio](https://diego-rodriguez-portfolio.vercel.app/).
+
+---
+
+### 🛠️ Stack técnico
 
 <div align="center">
 
-#### Lenguajes de Programación
-![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+#### Backend
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![Livewire](https://img.shields.io/badge/Livewire-4E56A6?style=for-the-badge&logo=livewire&logoColor=white)
+![Inertia.js](https://img.shields.io/badge/Inertia.js-9553E9?style=for-the-badge&logo=inertia&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-404D59?style=for-the-badge&logo=express&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 
-#### Frameworks y Librerías
-![Angular](https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white)
-![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D)
-![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white)
-![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
-![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi)
-![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white)
+#### Frontend
+![Vue 3](https://img.shields.io/badge/Vue%203-35495E?style=for-the-badge&logo=vuedotjs&logoColor=4FC08D)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
 
-#### Desarrollo Web
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/bootstrap-%23563D7C.svg?style=for-the-badge&logo=bootstrap&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white)
+#### Escritorio y móvil
+![Electron](https://img.shields.io/badge/Electron-191970?style=for-the-badge&logo=electron&logoColor=white)
+![Capacitor](https://img.shields.io/badge/Capacitor-119EFF?style=for-the-badge&logo=capacitor&logoColor=white)
+![Ionic](https://img.shields.io/badge/Ionic-3880FF?style=for-the-badge&logo=ionic&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-#### Bases de Datos & DevOps
-![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white)
+#### Bases de datos
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-07405E?style=for-the-badge&logo=sqlite&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+
+#### DevOps y herramientas
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Plesk](https://img.shields.io/badge/Plesk-52BBE6?style=for-the-badge&logo=plesk&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 
-#### Herramientas de Análisis de Datos
-![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23#ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-
-#### Control de Versiones
-![Git](https://img.shields.io/badge/git-%23F05032.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+#### Pruebas
+![PHPUnit](https://img.shields.io/badge/PHPUnit-366488?style=for-the-badge&logo=php&logoColor=white)
+![Pest](https://img.shields.io/badge/Pest-F28D1A?style=for-the-badge&logo=php&logoColor=white)
+![Vitest](https://img.shields.io/badge/Vitest-6E9F18?style=for-the-badge&logo=vitest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
 
 </div>
 
@@ -92,36 +155,19 @@ Soy un **Ingeniero de Software** con visión estratégica, especializado en el d
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=D13G0ARJ&show_icons=true&theme=dark&include_all_commits=true&count_private=true" alt="GitHub Stats" height="170px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=D13G0ARJ&layout=compact&theme=dark" alt="Most Used Languages" height="170px" />
-  <br>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=D13G0ARJ&theme=dark" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=D13G0ARJ&layout=compact&theme=dark" alt="Top languages" height="170px" />
 </div>
 
 ---
 
-### 📈 Actividad de Contribuciones
-
-Esta gráfica refleja mi actividad reciente en proyectos públicos y privados.
+### 📈 Actividad de contribuciones
 
 <div align="center">
   <img src="https://raw.githubusercontent.com/D13G0ARJ/D13G0ARJ/output/github-contribution-grid-snake.svg" alt="Snake animation" width="100%"/>
 </div>
 
-
 ---
 
-### 🏆 Reconocimientos y Trofeos
+### 📫 Contacto
 
-<div align="center">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=D13G0ARJ&theme=tokyonight&no-frame=true&margin-w=15&margin-h=15" alt="Trophies" />
-  </a>
-</div>
-
----
-
-## 💡 Random Dev Quote:
-
-![Random Dev Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
-
----
+¿Tienes un proyecto en mente? Escríbeme a **rodrijime34@gmail.com** o por [LinkedIn](https://www.linkedin.com/in/d13g0arj).
