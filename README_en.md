@@ -27,17 +27,18 @@
 
 ### 👨‍💻 About me
 
-I am a **Systems Engineer** and **Full Stack** developer. I build and maintain web applications with **Laravel, Vue and React**, and I ship my own products end to end: Windows desktop apps with Electron and Android apps with Capacitor.
+I am a **Systems Engineer** and **Full Stack** developer. I build and maintain web applications with **PHP, JavaScript/TypeScript and Python**, and I ship my own products end to end: Windows desktop apps with Electron and Android apps with Capacitor.
 
 * 🌍 **Remote work:** one year at a Spanish company, fully remote, responsible for maintenance and incident resolution of production Laravel applications on a multi-tenant platform.
 * 🧩 **Freelance projects:** custom web systems for several clients, from requirements analysis to deployment.
 * 🚀 **From idea to installer:** design, development, testing, Docker deployment and continuous integration with GitHub Actions.
+* 🔀 **Beyond Laravel:** Laravel is my specialty, but not my only stack. I also build with **Node.js** (NestJS, Express), **Python** (FastAPI, Flask), end-to-end **TypeScript** and **Next.js**, and I pick the tool that fits the project.
 
 ---
 
 ### 💼 How I can help
 
-* **Custom web systems:** inventory, sales, invoicing, bookings and admin dashboards.
+* **Custom web systems:** inventory, sales, invoicing, bookings and admin dashboards, in Laravel, Node.js or Python as the project requires.
 * **Laravel maintenance and rescue:** bug fixing, version upgrades and deployment.
 * **Desktop and mobile apps:** Windows with Electron and Android with Capacitor, with installer and automatic updates.
 * **Integrations and automation:** REST APIs, AI assistants and Telegram bots.
