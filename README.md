@@ -50,13 +50,13 @@ Soy **Ingeniero de Sistemas** y desarrollador **Full Stack**. Construyo y manten
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://diego-rodriguez-portfolio.vercel.app/#projects"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/nexus-wms.webp" alt="Nexus WMS" width="100%"/></a>
+<a href="https://github.com/D13G0ARJ/nexus-wms"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/nexus-wms.webp?v=2" alt="Nexus WMS" width="100%"/></a>
 <br/>
-<a href="https://diego-rodriguez-portfolio.vercel.app/#projects"><b>Nexus WMS</b></a> · <i>Código privado</i>
+<a href="https://github.com/D13G0ARJ/nexus-wms"><b>Nexus WMS</b></a>
 <br/>
-Gestión de almacenes multi-sucursal con movimientos de inventario atómicos, colas sobre Redis y control de acceso por roles.
+Gestión de almacenes multi-sucursal con movimientos de inventario atómicos, API REST, webhooks firmados, planes con Stripe y control de acceso por roles.
 <br/>
-<sub>Laravel 11 · Livewire 3 · MySQL · Redis · Docker</sub>
+<sub>Laravel 13 · Livewire 3 · MySQL · Redis · Docker</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/D13G0ARJ/doclibre"><img src="https://diego-rodriguez-portfolio.vercel.app/projects/doclibre.webp" alt="DocLibre" width="100%"/></a>
